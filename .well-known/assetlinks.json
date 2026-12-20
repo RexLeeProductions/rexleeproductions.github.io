@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.rexleeproductions.plateful",
+    "sha256_cert_fingerprints": ["6C:5B:E4:6A:D2:C6:85:01:4A:90:F7:13:87:B9:0E:62:87:19:F0:1B:AF:B7:0A:01:34:87:9F:CD:22:52:F3:A0"]
+  }
+}]
